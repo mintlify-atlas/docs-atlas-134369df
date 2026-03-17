@@ -1,0 +1,88 @@
+{
+  "projectType": "saas",
+  "projectName": "Zoo Arcadia",
+  "projectDescription": "A full-stack PHP web application for managing a zoo, featuring a public-facing website with animal/habitat browsing and a role-based back-office for administrators, veterinarians, and employees.",
+  "theme": "almond",
+  "primaryColor": "#848c8e",
+  "lightColor": "#11161e",
+  "darkColor": "#cfd0d2",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Getting Started",
+        "groups": [
+          {
+            "group": "Overview",
+            "pages": ["introduction", "quickstart"]
+          },
+          {
+            "group": "Setup",
+            "pages": ["setup/requirements", "setup/local", "setup/docker", "setup/environment", "setup/database"]
+          }
+        ]
+      },
+      {
+        "tab": "Features",
+        "groups": [
+          {
+            "group": "Public Site",
+            "pages": ["features/animals", "features/habitats", "features/services", "features/testimonials", "features/contact"]
+          },
+          {
+            "group": "Back-Office",
+            "pages": ["features/backoffice-overview", "features/admin", "features/veterinarian", "features/employee"]
+          }
+        ]
+      },
+      {
+        "tab": "Architecture",
+        "groups": [
+          {
+            "group": "Core Concepts",
+            "pages": ["architecture/overview", "architecture/routing", "architecture/mvc-domains", "architecture/permissions"]
+          },
+          {
+            "group": "Database",
+            "pages": ["architecture/database-schema", "architecture/migrations"]
+          },
+          {
+            "group": "Assets",
+            "pages": ["architecture/assets-gulp"]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "REST API",
+            "pages": ["api/overview", "api/animals", "api/habitats", "api/services", "api/schedules", "api/testimonials"]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Role-based access control (Admin, Veterinarian, Employee)",
+    "Public animal and habitat browsing with filtering",
+    "Veterinary health report tracking per animal",
+    "Employee feeding log management",
+    "Admin CMS for managing content, users, and services",
+    "Habitat improvement suggestions workflow",
+    "Animal click statistics tracking",
+    "Visitor testimonials with moderation workflow",
+    "Contact form with email notification via PHPMailer",
+    "Cloudinary image management integration",
+    "Docker-based deployment support",
+    "Screaming Architecture (domain-driven MVC structure)"
+  ],
+  "publicApiSurface": [
+    "GET /api/animals — List all animals",
+    "GET /api/animals/{id} — Get animal by ID",
+    "GET /api/habitats — List all habitats",
+    "GET /api/habitats/{id} — Get habitat by ID",
+    "GET /api/services — List all services",
+    "GET /api/schedules — Get zoo schedules",
+    "GET /api/testimonials — Get validated testimonials"
+  ]
+}
